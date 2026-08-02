@@ -1,17 +1,11 @@
-## [1.0.0] - 2023-08-23
+## [1.0.0] - 2026-08-01
 ### Added
 - 5 Functions to get Bible Content
-
-
-## [1.0.1] - 2023-08-23
-
-### Fixed
 - Loading Bible
+- Fixed bug for getting individual verses.
 
 
-## [2.0.0] - 2023-08-23
-
-### Restore Missing Bible Verses
+## [1.0.1] - 2026-08-02
 - Restore Bible Verses
 - Matthew 17:21.
 - Matthew 18:11.
@@ -22,8 +16,3 @@
 - Mark 15:28.
 - Luke 17:36.
 - and more
-
-## [2.1.0] - 2023-11-16
-
-### Restore Missing Bible Verses
-- Fixed bug for getting individual verses.
